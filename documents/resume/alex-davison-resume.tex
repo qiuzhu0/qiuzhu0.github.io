@@ -1,15 +1,16 @@
-\documentclass[10pt,letterpaper]{article}
+\documentclass[11pt,letterpaper]{article}
 
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{microtype}
-\usepackage{newpxtext, newpxmath}
-\usepackage[margin=1cm]{geometry}
+\usepackage{newtxtext}
+\usepackage[margin=2cm]{geometry}
 \usepackage{enumitem}
 \usepackage{xcolor}
 \usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
 
 \setlength{\parindent}{0pt}
+\pagestyle{empty} % Suppress page numbers and running headers
 
 % --- Spacing model -------------------------------------------------------
 % All vertical rhythm is point-based and collapses via \addvspace so
@@ -54,7 +55,10 @@
 % --- Header: centered stack (name / contact line / tagline), rule below ---
 \begin{center}
   {\fontsize{18}{21}\selectfont\bfseries Alex Davison}\\[3pt]
-  {\footnotesize Pittsburgh, PA, (919) 819--7153, \href{mailto:alex@alexdavison.com}{alex@alexdavison.com}, \href{https://www.linkedin.com/in/alexander-davison-62086127b/}{LinkedIn}, \href{https://alexdavison.com/}{alexdavison.com}}\\[3pt]
+  {\footnotesize Pittsburgh, PA, (919) 819--7153,
+   \href{mailto:alex@alexdavison.com}{alex@alexdavison.com},
+   \href{https://www.linkedin.com/in/alexander-davison-62086127b/}{LinkedIn},
+   \href{https://alexdavison.com/}{alexdavison.com}}\\[3pt]
   {\small\itshape Software developer with a strong background in mathematics.}
 \end{center}
 
@@ -63,14 +67,14 @@
 \entry{Stony Brook University}{Stony Brook, New York}
 \begin{itemize}
   \item \textbf{Bachelor of Science in Mathematics,} Minor in Computer Science \hfill Expected May 2027
-  \item \textbf{Courses:} Computer Proofs, Algorithms, Cryptography (Graduate), Number Theory
+  \item \textbf{Courses:} Computer proofs, Algorithms, Cryptography (graduate), Number theory
 \end{itemize}
 
 \ressection{SKILLS}
 
 \begin{itemize}
   \item \textbf{Programming:} Python, TypeScript, C++
-  \item \textbf{Tools:} Git, GitHub, Linux, Bash, numpy, matplotlib, \LaTeX
+  \item \textbf{Tools:} Git, Linux, agent harnesses, FastAPI, numpy
   \item \textbf{Math:} analysis, formal verification, algorithm design
   \item \textbf{Core Competencies:} project strategy, problem-solving, collaboration
   \item \textbf{Languages:} English (native), Mandarin (fluent), Russian (beginner)
@@ -80,35 +84,27 @@
 
 \entry{Gecko Robotics}{Summer 2026}
 \subentry{Software Intern}{}
-\entrydesc{Solo-built the logbook pages and integration to Gecko's Cantilever software platform for power plants, encompassing all logging modes including daily operator rounds, offloading reports, and work orders. Integrated logbook context into Cantilever's agentic document search and LLM pipeline, and interviewed control room operators on-site at multiple plants, translating operator feedback into logbook features. Rolled out to 150+ plants in the US, comprising 5\% of the North American power grid.}
+\entrydesc{Built the logbook pages and integrations for Gecko's Cantilever platform, supporting daily operator rounds, offloading reports, and work orders. Integrated logbook context into Cantilever's agentic document search and LLM pipeline. Interviewed control room operators at multiple plants and turned their feedback into logbook features. Deployed to 150+ plants across the United States, representing 5\% of North America's power grid.}
 
 \entry{Reprogramming}{}
 \subentry{Software Developer (Contracted)}{2024}
-\entrydesc{Designed and developed a JavaScript web application for Thales Academy, a network of 13 Pre-K--12 schools, automating creation of math worksheets for elementary students, with teacher-tailorable parameters to ensure alignment with curricula.}
-
-\entry{DataAnnotation}{}
-\subentry{Freelance Software Developer}{2023--25}
-\entrydesc{Worked on a variety of script and codebase revisions across multiple languages (Python, Java, JavaScript, C, C++), providing thorough code reviews, troubleshooting approaches, and detailed explanations of revisions implemented.}
-
-\entry{Math Tutoring}{}
-\subentry{Math Tutor}{2023--now}
-\entrydesc{Tutored students weekly on subjects ranging from elementary level math to calculus 4: private (2023--2024), Mathnasium (2024--2025), SBU ASTC (2025--present).}
+\entrydesc{Designed and built a JavaScript web application for Thales Academy, a network of 13 Pre-K--12 schools. It automates elementary math worksheet creation and lets teachers tailor parameters to match their curricula.}
 
 \ressection{PROJECTS}
 
 \entry{ChessDB Mobile}{2023}
-\entrydesc{A mobile-friendly web app for exploring chess openings with live statistics and evaluation data from chessdb.cn and lichess.org. The original codebase behind the \href{https://chesspath.pro}{ChessPath} program, with hundreds of users.}
+\entrydesc{A mobile-friendly web app for exploring chess openings with live statistics and evaluation data from chessdb.cn and lichess.org. It is the original codebase behind \href{https://chesspath.pro}{ChessPath}, a program used by hundreds of people.}
 
 \entry{EOcross Solver}{2022}
-\entrydesc{A novel algorithm for Rubik's cube EOcross-solving that balances computer optimization with human intuition. The \href{https://crystalcuber.com}{CrystalCube} project implements my algorithm, used for training by several top speedsolvers.}
+\entrydesc{Developed an algorithm for solving Rubik's Cube EOcross cases that balances computer optimization with human intuition. The \href{https://crystalcuber.com}{CrystalCube} project implements the algorithm and is used by several top speedcubers for training.}
 
-\ressection{STUDENT ENGAGEMENT}
+\ressection{ENGAGEMENT}
 
-\entry{HackNYU 2025}{2025}
+\entry{HackNYU}{2025}
 \begin{itemize}
-  \item Put together and led a four-person team. Guided brainstorming and project planning sessions.
-  \item Developed front-end user profile UI, and back-end database support in Python with SQLite.
-  \item Coordinated the merging of all contributors' work in Git/GitHub and produced the finalized project.
+  \item Led a four-person team through brainstorming and project planning.
+  \item Built the front-end user profile and back-end database support with Python and SQLite.
+  \item Coordinated contributions in Git and GitHub and delivered the finished project.
 \end{itemize}
 
 \mixedentry{USA Computing Olympiad}{}{2017}
