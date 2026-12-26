@@ -4,8 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mathematics — Alex Davison</title>
-<meta name="description" content="Course notes and mathematical writing of Alexander Davison.">
+<meta name="description" content="Mathematics blog and notes of Alexander Davison.">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css" integrity="sha384-WwGtaC6ywCHxA5cstpj/3+xIZvTez8dq2IcBQaXRkenHZ7FVVq1ZROtURwfbtTlG" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js" integrity="sha384-a1WQdjRj162i159OYq041X6I4K8NenkrI09LlPmiHg0YOb7CR+wJOraXwK9abpnE" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/contrib/auto-render.min.js" integrity="sha384-bjyGPfbij8/NDKJhSGZNP/khQVgtHUE5exjm4Ydllo42FwIgYsdLO2lXGmRBf5Mz" crossorigin="anonymous"
+        onload="renderMathInElement(document.body);"></script>
 </head>
 <body>
 <nav>
@@ -18,6 +22,80 @@
 </nav>
 <main>
   <h1>Mathematics</h1>
+  <p>Some of my articles.</p>
+  <section class="math-blog" aria-label="Mathematics blog">
+    <details class="blog-entry">
+      <summary>Galois connections 12/25/26</summary>
+      <article>
+        <p>
+          Adjunctions abound in categorical mathematics. One particularly nice class of instances of this phenomenon lies in Galois connections. The original formulation being in field theory coming from &Eacute;variste Galois, it has since been generalized greatly.
+        </p>
+        <p>
+          Recall that a <em><b>partially-ordered set</b></em> (poset) is a set \(A\) together with a relation \(\leqslant\) on \(A\) with the following properties:
+        </p>
+        <ol>
+          <li>Reflexivity: \(a \leqslant a\).</li>
+          <li>Antisymmetry: If \(a \leqslant b\) and \(b \leqslant a\), then \(a = b\).</li>
+          <li>Transitivity: If \(a \leqslant b\) and \(b \leqslant c\), then \(a \leqslant c\).</li>
+        </ol>
+        <p>
+          This structure is the most fundamental object in order theory, hence references to &ldquo;order&rdquo; often tacitly involves posets. The correct notion of a &ldquo;structure-preserving&rdquo; map between posets is that of a <em><b>monotone</b></em> function, which preserves order, i.e., if \(f : A \to B\) is monotone, then \(a \leqslant b\) implies that \(f(a) \leqslant f(b)\). A classic example of a monotone function is the floor operation \(\lfloor\;\rfloor : \mathbb{R} \to \mathbb{Z}\) which preserves order as you move from the poset of real numbers to the poset of integers.
+        </p>
+        <p>
+          Now suppose you have a pair of posets \(A\) and \(B\) and a pair of monotone functions going back and forth between the two \(f : A \leftrightarrows B : g\). Naturally, if the functions are inverses, then this correspondence is an isomorphism. But this typically isn&rsquo;t the case; for the sake of discussion let&rsquo;s fix an example \(f : \mathbb{R} \to \mathbb{Z} : g\) where \(f\) is the floor function and \(g\) is the inclusion map \(\mathbb{Z} \to \mathbb{R}\). Clearly, the floor function loses information. So this pair of monotone functions doesn&rsquo;t describe an isomorphism, but there is still some feeling of correspondence. In particular,
+          \[
+            f(a) \leqslant b \quad \Leftrightarrow \quad a \leqslant g(b).
+          \]
+          This sort of correspondence between monotone functions \(f\) and \(g\) is called a <em><b>Galois connection</b></em>. Another example, a connection between powersets \(2^G\) and subgroups \(\mathsf{Sub}(G)\) for groups \(G\):
+          \[
+            f : 2^G \leftrightarrows \mathsf{Sub}(G) : g \\
+            f(A) = \langle A \rangle, \quad g(H) = H.
+          \]
+          A common pattern in general is connections between free constructions paired with forgetful maps, like above (group generation paired with forgetting group structure).
+        </p>
+        <p>
+          To the categorically inclined, \(f\) looks like some sort of left adjoint of \(g\) and \(g\) a right adjoint of \(f\). They are. If you regard the posets as (thin, skeletal) categories, then monotone functions are precisely functors, and Galois connections are precisely adjunctions. So we write \(f \dashv g\). As an immediate result imported from category theory: If an adjoint exists, then it is unique. Another especially useful result is that left adjoints preserve suprema. (Recall that a <em><b>supremum</b></em> of a subset of a poset is its least upper bound.) This follows from how left adjoints preserve colimits, and that suprema are exactly colimits. Analogously, right adjoints preserve infima. Symbolically, if \(f : A \leftrightarrows B : g\) is a Galois connection, then
+          \[
+            f\left(\bigvee_i a_i\right) = \bigvee_i f(a_i), \quad g\left(\bigwedge_i b_i \right) = \bigwedge_i g(b_i).
+          \]
+        </p>
+        <p>
+          Now for the cool result that first got me interested:
+        </p>
+        <p>
+          <b>Proposition.</b> If \(f : A \leftrightarrows B : g\) is a Galois connection, then \(g \circ f\) is a closure operator \(A \to A\) and \(f \circ g\) an interior operator \(B \to B\).
+        </p>
+        <p>
+          Recall that a <em><b>closure operator</b></em> \(\mathrm{cl} : A \to A\) on a poset is a function with the following properties:
+        </p>
+        <ol>
+          <li>Extensivity: \(a \leqslant \mathrm{cl}(a)\).</li>
+          <li>Monotonicity: If \(a \leqslant a'\), then \(\mathrm{cl}(a) \leqslant \mathrm{cl}(a')\).</li>
+          <li>Idempotency: \(\mathrm{cl} \circ \mathrm{cl} = \mathrm{cl}\).</li>
+        </ol>
+        <p>
+          Interior operators are defined analogously, with the inequalities reversed. Some examples of closure operators include topological closure, linear span, subgroup generation, convex hull, and equivalence relations generated by relations. Respective interior operators would be topological interior, largest contained subspace, largest contained subgroup, largest convex subset, and largest contained equivalence relation.
+        </p>
+        <p>
+          The proposition says that Galois connections give rise to closure and interior operators; but there&rsquo;s also a sense in the opposite direction that all closure and interior operators can be &ldquo;decomposed&rdquo; into pairs of adjoint maps (a Galois connection). As a most simple witness to this decomposition that guarantees its possibility, let \(f\) be the closure operator and \(g\) the inclusion (viz. floor function as earlier is itself an interior operator, and we paired it with the inclusion). The decomposition is not necessarily unique.
+        </p>
+        <p>
+          <em>Proof of proposition.</em> Let \(f : A \leftrightarrows B : g\) be a Galois connection and let \(\mathrm{cl} = g \circ f\). Verifying each of the closure operator properties:
+        </p>
+        <ol>
+          <li>Extensivity: By the Galois connection, \(f(a) \leqslant f(a)\) implies \(a \leqslant g(f(a)) = \mathrm{cl}(a)\).</li>
+          <li>Monotonicity: By monotonicity of \(f\), \(a \leqslant a'\) implies \(f(a) \leqslant f(a')\), then use monotonicity of \(g\) to obtain \(g(f(a)) \leqslant g(f(a'))\), i.e., \(\mathrm{cl}(a) \leqslant \mathrm{cl}(a')\).</li>
+          <li>Idempotency: We verified that \(a \leqslant \mathrm{cl}(a)\); by monotonicity \(\mathrm{cl}(a) \leqslant \mathrm{cl}(\mathrm{cl}(a))\). For the other direction, the Galois connection applied to \(g(f(a)) \leq g(f(a))\) gives \(f(g(f(a))) \leqslant f(a)\), then by monotonicity \(g(f(g(f(a)))) \leqslant g(f(a))\).</li>
+        </ol>
+        <p>
+          An analogous argument shows that \(f \circ g\) is an interior operator.
+        </p>
+        <p>
+
+        </p>
+      </article>
+    </details>
+  </section>
 </main>
 <hr>
 <footer>
