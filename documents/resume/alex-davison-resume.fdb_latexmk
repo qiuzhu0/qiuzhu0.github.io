@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1797121446.91203 "/Users/alex/Documents/qiuzhu0.github.io/documents/resume/alex-davison-resume.tex" "alex-davison-resume.pdf" "alex-davison-resume" 1797121447.29795 0
-  "/Users/alex/Documents/qiuzhu0.github.io/documents/resume/alex-davison-resume.tex" 1797121446.70078 4637 0e57632293008aee08fdcda0f3b2ed7b ""
+["pdflatex"] 1798836253.28817 "/Users/alex/Documents/qiuzhu0.github.io/documents/resume/alex-davison-resume.tex" "alex-davison-resume.pdf" "alex-davison-resume" 1798836253.67499 0
+  "/Users/alex/Documents/qiuzhu0.github.io/documents/resume/alex-davison-resume.tex" 1798836253.10629 4787 dbeb8bce9d9f6fb367793c0f6bff2146 ""
   "/Users/alex/Library/texmf/tex/latex/enumitem/enumitem.sty" 1738874546 52272 63d293bc0d496619edb57585740861a2 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/newtx/ntx-ec-tlf.enc" 1698694482 2914 fdbc4a54b9bc76f4551b5303f2737d33 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/enc/dvips/tex-gyre/q-ts1.enc" 1529098226 3124 3813fd4c981d99822890a2861b0d274c ""
@@ -79,9 +79,9 @@
   "/usr/local/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1787883329 5573038 b99aad5e4898a9034e953632f940512b ""
   "/usr/local/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1774209607 3636776 dc5fa9b6b1453b9d196cd42edf876004 ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
-  "alex-davison-resume.aux" 1797121447.25944 162 55205a9e8a8eca30d36afb389b0617bf "pdflatex"
-  "alex-davison-resume.out" 1797121447.16183 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "alex-davison-resume.tex" 1797121446.70078 4637 0e57632293008aee08fdcda0f3b2ed7b ""
+  "alex-davison-resume.aux" 1798836253.63656 162 55205a9e8a8eca30d36afb389b0617bf "pdflatex"
+  "alex-davison-resume.out" 1798836253.53651 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "alex-davison-resume.tex" 1798836253.10629 4787 dbeb8bce9d9f6fb367793c0f6bff2146 ""
   (generated)
   "alex-davison-resume.aux"
   "alex-davison-resume.log"
